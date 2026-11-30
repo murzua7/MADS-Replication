@@ -42,6 +42,11 @@ def main() -> None:
           f"T={h1['T']} ({h1['fwd_ms']}/{h1['vg_ms']} ms, peak {h1['peak_gb']:.2f} GB)")
     print(f"Population scaling: {p0['agents']} ({p0['vg_ms']} ms) -> "
           f"{p1['agents']} ({p1['vg_ms']} ms, {p1['ratio']}x fwd)")
+    fd_chk = load("dabs_fd_check.json")["checks"]
+    for c in fd_chk:
+        print(f"FD check [{c['tag']} h={c['h']}]: cos={c['cosine']:.8f}, "
+              f"sign={c['sign_agree']}/{c['n_active']}, med_rel={c['median_rel_err_active']:.2e}, "
+              f"flips={c['sign_flips_count']}, vg={c['vg_s']:.2f}s, fd={c['fd_s']:.2f}s")
 
     print("\n=== Section 5.2 & Table 2: Rolling Forecasts & Baselines ===")
     for key, fkey, label in [

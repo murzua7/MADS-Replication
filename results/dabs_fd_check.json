@@ -1,0 +1,544 @@
+{
+  "refit": "2019Q1",
+  "D": 84,
+  "n_train_origins": 58,
+  "checks": [
+    {
+      "tag": "soft_untrained",
+      "h": 1e-05,
+      "loss": 1089.9210686858032,
+      "grad_norm": 830.4509888523738,
+      "fd_norm": 830.4513754022307,
+      "cosine": 0.9999999999991385,
+      "n_params": 84,
+      "n_active": 84,
+      "sign_agree": 84,
+      "sign_flips_count": 0,
+      "sign_flips": [],
+      "median_rel_err_active": 2.3269338356007426e-06,
+      "p95_rel_err_active": 4.069649303335696e-05,
+      "max_rel_err_active": 0.000364347946748887,
+      "max_abs_err": 0.0010687498036645593,
+      "line_search": {
+        "0.0001": {
+          "loss_new": 1089.8380267030866,
+          "delta": -0.08304198271662244,
+          "lowered": true
+        },
+        "0.001": {
+          "loss_new": 1089.0908960745633,
+          "delta": -0.8301726112399592,
+          "lowered": true
+        },
+        "0.01": {
+          "loss_new": 1081.6464938023094,
+          "delta": -8.27457488349387,
+          "lowered": true
+        }
+      },
+      "top5_discrepancies": [
+        {
+          "idx": 3,
+          "name": "config.firm_demand_speed[0]",
+          "grad": -0.004710760973599903,
+          "fd": -0.004709045242634602,
+          "abs_err": 1.7157309653015318e-06,
+          "rel_err": 0.000364347946748887,
+          "sign_match": true
+        },
+        {
+          "idx": 71,
+          "name": "config.firm_price_speed_dp[14]",
+          "grad": -0.12576679310496816,
+          "fd": -0.12577642110045417,
+          "abs_err": 9.627995486011232e-06,
+          "rel_err": 7.654849296691004e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 18,
+          "name": "config.firm_demand_speed[15]",
+          "grad": -0.6602767582922819,
+          "fd": -0.660322086787346,
+          "abs_err": 4.532849506411196e-05,
+          "rel_err": 6.864603800343546e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 40,
+          "name": "config.firm_inventory_target[1]",
+          "grad": 0.001797027719893829,
+          "fd": 0.0017971046872844452,
+          "abs_err": 7.696739061607664e-08,
+          "rel_err": 4.2828551480982405e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 37,
+          "name": "config.firm_inventory_existing[16]",
+          "grad": -0.43211856789812003,
+          "fd": -0.4321009555496857,
+          "abs_err": 1.7612348434337122e-05,
+          "rel_err": 4.0759799783205856e-05,
+          "sign_match": true
+        }
+      ],
+      "vg_s": 37.25100798881613,
+      "fd_s": 42.71043635485694
+    },
+    {
+      "tag": "soft_trained",
+      "h": 1e-05,
+      "loss": 1106.799853198081,
+      "grad_norm": 840.8004408928588,
+      "fd_norm": 840.8002744371917,
+      "cosine": 0.9999999999995857,
+      "n_params": 84,
+      "n_active": 84,
+      "sign_agree": 84,
+      "sign_flips_count": 0,
+      "sign_flips": [],
+      "median_rel_err_active": 1.4433979031753764e-06,
+      "p95_rel_err_active": 1.3571521136106226e-05,
+      "max_rel_err_active": 0.0002906040608107075,
+      "max_abs_err": 0.0004977860373855947,
+      "line_search": {
+        "0.0001": {
+          "loss_new": 1106.7157762587667,
+          "delta": -0.08407693931440008,
+          "lowered": true
+        },
+        "0.001": {
+          "loss_new": 1105.959367374327,
+          "delta": -0.8404858237540793,
+          "lowered": true
+        },
+        "0.01": {
+          "loss_new": 1098.421825494951,
+          "delta": -8.378027703130101,
+          "lowered": true
+        }
+      },
+      "top5_discrepancies": [
+        {
+          "idx": 7,
+          "name": "config.firm_demand_speed[4]",
+          "grad": 0.007501559944763796,
+          "fd": 0.007503740562242454,
+          "abs_err": 2.1806174786576787e-06,
+          "rel_err": 0.0002906040608107075,
+          "sign_match": true
+        },
+        {
+          "idx": 61,
+          "name": "config.firm_price_speed_dp[4]",
+          "grad": 0.14703992456129647,
+          "fd": 0.1470448637519439,
+          "abs_err": 4.9391906474238745e-06,
+          "rel_err": 3.358968495326706e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 55,
+          "name": "config.firm_inventory_target[16]",
+          "grad": 1.1139369662562109,
+          "fd": 1.1139003163407322,
+          "abs_err": 3.664991547869256e-05,
+          "rel_err": 3.2902329715724474e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 11,
+          "name": "config.firm_demand_speed[8]",
+          "grad": -0.17134623077558225,
+          "fd": -0.17134069594249013,
+          "abs_err": 5.534833092124547e-06,
+          "rel_err": 3.230308515836946e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 37,
+          "name": "config.firm_inventory_existing[16]",
+          "grad": -2.114926538735065,
+          "fd": -2.1148970859030665,
+          "abs_err": 2.945283199862203e-05,
+          "rel_err": 1.3926366533360461e-05,
+          "sign_match": true
+        }
+      ],
+      "vg_s": 0.20657403417862952,
+      "fd_s": 28.265760716050863
+    },
+    {
+      "tag": "soft_trained_h1e-4",
+      "h": 0.0001,
+      "loss": 1106.799853198081,
+      "grad_norm": 840.8004408928588,
+      "fd_norm": 840.7994868187524,
+      "cosine": 0.9999999999978256,
+      "n_params": 84,
+      "n_active": 84,
+      "sign_agree": 84,
+      "sign_flips_count": 0,
+      "sign_flips": [],
+      "median_rel_err_active": 3.123714354993197e-06,
+      "p95_rel_err_active": 3.565461851558058e-05,
+      "max_rel_err_active": 0.0002880291855762779,
+      "max_abs_err": 0.0010835006166871608,
+      "line_search": {
+        "0.0001": {
+          "loss_new": 1106.7157762587667,
+          "delta": -0.08407693931440008,
+          "lowered": true
+        },
+        "0.001": {
+          "loss_new": 1105.959367374327,
+          "delta": -0.8404858237540793,
+          "lowered": true
+        },
+        "0.01": {
+          "loss_new": 1098.421825494951,
+          "delta": -8.378027703130101,
+          "lowered": true
+        }
+      },
+      "top5_discrepancies": [
+        {
+          "idx": 7,
+          "name": "config.firm_demand_speed[4]",
+          "grad": 0.007501559944763796,
+          "fd": 0.007503721235480043,
+          "abs_err": 2.1612907162467387e-06,
+          "rel_err": 0.0002880291855762779,
+          "sign_match": true
+        },
+        {
+          "idx": 18,
+          "name": "config.firm_demand_speed[15]",
+          "grad": -0.672855871368568,
+          "fd": -0.6729279721184867,
+          "abs_err": 7.210074991870208e-05,
+          "rel_err": 0.00010714482516117913,
+          "sign_match": true
+        },
+        {
+          "idx": 17,
+          "name": "config.firm_demand_speed[14]",
+          "grad": 0.059693416917005346,
+          "fd": 0.059690246416721486,
+          "abs_err": 3.170500283859734e-06,
+          "rel_err": 5.3115885327817265e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 5,
+          "name": "config.firm_demand_speed[2]",
+          "grad": -13.16820359033706,
+          "fd": -13.167585611881803,
+          "abs_err": 0.0006179784552564627,
+          "rel_err": 4.69317970257834e-05,
+          "sign_match": true
+        },
+        {
+          "idx": 55,
+          "name": "config.firm_inventory_target[16]",
+          "grad": 1.1139369662562109,
+          "fd": 1.1138968204704722,
+          "abs_err": 4.0145785738632256e-05,
+          "rel_err": 3.604084777051077e-05,
+          "sign_match": true
+        }
+      ],
+      "vg_s": 0.17812535492703319,
+      "fd_s": 28.174186742166057
+    },
+    {
+      "tag": "exact_untrained",
+      "h": 1e-05,
+      "loss": 2321.200484818315,
+      "grad_norm": 915.888869648878,
+      "fd_norm": 12550.89910464448,
+      "cosine": 0.1804365534436878,
+      "n_params": 84,
+      "n_active": 83,
+      "sign_agree": 42,
+      "sign_flips_count": 41,
+      "sign_flips": [
+        {
+          "idx": 6,
+          "name": "config.firm_demand_speed[3]",
+          "grad": -0.8228244903502346,
+          "fd": 992.7881591465847
+        },
+        {
+          "idx": 7,
+          "name": "config.firm_demand_speed[4]",
+          "grad": 0.26898734327956686,
+          "fd": -774.8032753852384
+        },
+        {
+          "idx": 9,
+          "name": "config.firm_demand_speed[6]",
+          "grad": -12.081951884684091,
+          "fd": 452.60279407557385
+        },
+        {
+          "idx": 10,
+          "name": "config.firm_demand_speed[7]",
+          "grad": -12.809053989787547,
+          "fd": 1493.3119762645217
+        },
+        {
+          "idx": 11,
+          "name": "config.firm_demand_speed[8]",
+          "grad": -0.04144828217337604,
+          "fd": 1547.8367957712178
+        },
+        {
+          "idx": 12,
+          "name": "config.firm_demand_speed[9]",
+          "grad": 5.982115533175987,
+          "fd": -2718.2110485227895
+        },
+        {
+          "idx": 13,
+          "name": "config.firm_demand_speed[10]",
+          "grad": 9.532977311644427,
+          "fd": -81.79390897566918
+        },
+        {
+          "idx": 14,
+          "name": "config.firm_demand_speed[11]",
+          "grad": -11.882224239767526,
+          "fd": 1330.7382256016353
+        },
+        {
+          "idx": 15,
+          "name": "config.firm_demand_speed[12]",
+          "grad": -11.581723336229723,
+          "fd": 2081.6008081510518
+        },
+        {
+          "idx": 18,
+          "name": "config.firm_demand_speed[15]",
+          "grad": -0.6396220748271313,
+          "fd": 589.0418641683937
+        }
+      ],
+      "median_rel_err_active": 0.9999975545372899,
+      "p95_rel_err_active": 1.0558278620946326,
+      "max_rel_err_active": 1.3962489935282854,
+      "max_abs_err": 3673.5314981346555,
+      "line_search": {
+        "0.0001": {
+          "loss_new": 2321.1127279165403,
+          "delta": -0.0877569017748101,
+          "lowered": true
+        },
+        "0.001": {
+          "loss_new": 2320.2726846885325,
+          "delta": -0.927800129782554,
+          "lowered": true
+        },
+        "0.01": {
+          "loss_new": 2312.0513737162873,
+          "delta": -9.149111102027746,
+          "lowered": true
+        }
+      },
+      "top5_discrepancies": [
+        {
+          "idx": 75,
+          "name": "config.habit_persistence",
+          "grad": 97.19842478477314,
+          "fd": -245.29633228667078,
+          "abs_err": 342.4947570714439,
+          "rel_err": 1.3962489935282854,
+          "sign_match": false
+        },
+        {
+          "idx": 79,
+          "name": "config.investment_propensity_raw",
+          "grad": -182.8318896670693,
+          "fd": 886.4159041877427,
+          "abs_err": 1069.247793854812,
+          "rel_err": 1.20625971262847,
+          "sign_match": false
+        },
+        {
+          "idx": 13,
+          "name": "config.firm_demand_speed[10]",
+          "grad": 9.532977311644427,
+          "fd": -81.79390897566918,
+          "abs_err": 91.32688628731361,
+          "rel_err": 1.116548743433697,
+          "sign_match": false
+        },
+        {
+          "idx": 83,
+          "name": "config.repayment_rate_firm_raw",
+          "grad": 80.58045346953291,
+          "fd": -781.6181157522806,
+          "abs_err": 862.1985692218135,
+          "rel_err": 1.1030944035783727,
+          "sign_match": false
+        },
+        {
+          "idx": 52,
+          "name": "config.firm_inventory_target[13]",
+          "grad": -1.8564798338253377,
+          "fd": 31.431177376362026,
+          "abs_err": 33.28765721018736,
+          "rel_err": 1.0590649154371643,
+          "sign_match": false
+        }
+      ],
+      "vg_s": 37.678607707843184,
+      "fd_s": 41.81004134588875
+    },
+    {
+      "tag": "exact_trained",
+      "h": 1e-05,
+      "loss": 2293.865784987369,
+      "grad_norm": 1072.032700148184,
+      "fd_norm": 38046.625888332856,
+      "cosine": 0.18774395146691375,
+      "n_params": 84,
+      "n_active": 83,
+      "sign_agree": 47,
+      "sign_flips_count": 36,
+      "sign_flips": [
+        {
+          "idx": 2,
+          "name": "config.export_elasticity",
+          "grad": 51.691431234632084,
+          "fd": -3737.3731629941176
+        },
+        {
+          "idx": 6,
+          "name": "config.firm_demand_speed[3]",
+          "grad": -1.2079840493953866,
+          "fd": 2110.7678219550507
+        },
+        {
+          "idx": 7,
+          "name": "config.firm_demand_speed[4]",
+          "grad": 0.4527594029683485,
+          "fd": -4787.982831476255
+        },
+        {
+          "idx": 8,
+          "name": "config.firm_demand_speed[5]",
+          "grad": 5.36255717115045,
+          "fd": -6073.421458404481
+        },
+        {
+          "idx": 10,
+          "name": "config.firm_demand_speed[7]",
+          "grad": -7.594792224413936,
+          "fd": 1973.4921660756297
+        },
+        {
+          "idx": 11,
+          "name": "config.firm_demand_speed[8]",
+          "grad": -0.2807520615592446,
+          "fd": 5703.462766223311
+        },
+        {
+          "idx": 13,
+          "name": "config.firm_demand_speed[10]",
+          "grad": 6.631382148380554,
+          "fd": -5173.649833704984
+        },
+        {
+          "idx": 15,
+          "name": "config.firm_demand_speed[12]",
+          "grad": -4.753025229093028,
+          "fd": 3246.374060358903
+        },
+        {
+          "idx": 20,
+          "name": "config.firm_demand_speed[17]",
+          "grad": -7.537760075531724,
+          "fd": 6279.777064241897
+        },
+        {
+          "idx": 21,
+          "name": "config.firm_inventory_existing[0]",
+          "grad": -8.356483767903766,
+          "fd": 2626.577749924763
+        }
+      ],
+      "median_rel_err_active": 0.9997044651602414,
+      "p95_rel_err_active": 1.0579118243153618,
+      "max_rel_err_active": 1.3618456064148565,
+      "max_abs_err": 11346.399333496025,
+      "line_search": {
+        "0.0001": {
+          "loss_new": 2293.7625754090923,
+          "delta": -0.10320957827661914,
+          "lowered": true
+        },
+        "0.001": {
+          "loss_new": 2292.838176193215,
+          "delta": -1.0276087941538208,
+          "lowered": true
+        },
+        "0.01": {
+          "loss_new": 2283.1843698888856,
+          "delta": -10.681415098483285,
+          "lowered": true
+        }
+      },
+      "top5_discrepancies": [
+        {
+          "idx": 38,
+          "name": "config.firm_inventory_existing[17]",
+          "grad": -11.059103919595707,
+          "fd": 30.56304601614101,
+          "abs_err": 41.622149935736715,
+          "rel_err": 1.3618456064148565,
+          "sign_match": false
+        },
+        {
+          "idx": 83,
+          "name": "config.repayment_rate_firm_raw",
+          "grad": 193.0846775135764,
+          "fd": -1221.3914140602353,
+          "abs_err": 1414.4760915738118,
+          "rel_err": 1.1580858316923244,
+          "sign_match": false
+        },
+        {
+          "idx": 30,
+          "name": "config.firm_inventory_existing[9]",
+          "grad": -14.125625069416664,
+          "fd": 155.78007203203012,
+          "abs_err": 169.90569710144678,
+          "rel_err": 1.0906767141981566,
+          "sign_match": false
+        },
+        {
+          "idx": 27,
+          "name": "config.firm_inventory_existing[6]",
+          "grad": -81.3616631969848,
+          "fd": 1282.5005311697169,
+          "abs_err": 1363.8621943667017,
+          "rel_err": 1.0634398670562561,
+          "sign_match": false
+        },
+        {
+          "idx": 63,
+          "name": "config.firm_price_speed_dp[6]",
+          "grad": 52.518572264150826,
+          "fd": -897.9717108331897,
+          "abs_err": 950.4902830973406,
+          "rel_err": 1.0584857759220734,
+          "sign_match": false
+        }
+      ],
+      "vg_s": 0.20643643499352038,
+      "fd_s": 27.714242093032226
+    }
+  ]
+}
