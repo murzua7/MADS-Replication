@@ -1,0 +1,69 @@
+{
+  "nn_params": 401,
+  "n_refits": 5,
+  "n_oos_origins": 20,
+  "oos_loss_hand": 32.2076,
+  "oos_loss_nn": 36.8787,
+  "oos_loss_diff": 4.6711,
+  "oos_origin_wins_nn": 0,
+  "hand_gdp_rmse_ar1": 8.094,
+  "nn_gdp_rmse_ar1": 8.134,
+  "hand_cons_rmse_ar1": 9.056,
+  "nn_cons_rmse_ar1": 10.202,
+  "tier0_faults": 0,
+  "tier0_gaps": 0,
+  "tier2_top20_firm_share": 0.6601,
+  "tier2_engel_bottom": 0.7455,
+  "tier2_engel_top": 0.7367,
+  "tier2_engel_pass": true,
+  "tier2_peak_npl": 0.0252,
+  "tier2_cpi_stable": true,
+  "tier2_all_pass": true,
+  "per_refit": [
+    {
+      "refit": "2015Q1",
+      "train_origins": 42,
+      "train_loss_hand": 887.52144,
+      "train_loss_nn": 873.37273,
+      "oos_loss_hand": 1.05345,
+      "oos_loss_nn": 4.00085,
+      "seconds": 91.1
+    },
+    {
+      "refit": "2016Q1",
+      "train_origins": 46,
+      "train_loss_hand": 959.81067,
+      "train_loss_nn": 942.61776,
+      "oos_loss_hand": 1.21951,
+      "oos_loss_nn": 4.30065,
+      "seconds": 85.6
+    },
+    {
+      "refit": "2017Q1",
+      "train_origins": 50,
+      "train_loss_hand": 1043.06433,
+      "train_loss_nn": 1023.88219,
+      "oos_loss_hand": 1.24962,
+      "oos_loss_nn": 4.80617,
+      "seconds": 89.6
+    },
+    {
+      "refit": "2018Q1",
+      "train_origins": 54,
+      "train_loss_hand": 1066.86886,
+      "train_loss_nn": 1046.6012,
+      "oos_loss_hand": 2.68692,
+      "oos_loss_nn": 5.45834,
+      "seconds": 93.5
+    },
+    {
+      "refit": "2019Q1",
+      "train_origins": 58,
+      "train_loss_hand": 1106.90699,
+      "train_loss_nn": 1087.03936,
+      "oos_loss_hand": 154.82844,
+      "oos_loss_nn": 165.82737,
+      "seconds": 96.9
+    }
+  ]
+}

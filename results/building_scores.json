@@ -1,0 +1,87 @@
+{
+  "screened_counts": {
+    "2008Q1": 26,
+    "2009Q1": 26,
+    "2010Q1": 26,
+    "2011Q1": 23,
+    "2012Q1": 24,
+    "2013Q1": 24,
+    "2014Q1": 24,
+    "2015Q1": 24,
+    "2016Q1": 24,
+    "2017Q1": 24,
+    "2018Q1": 24,
+    "2019Q1": 24
+  },
+  "converged_counts": {
+    "2008Q1": 33,
+    "2009Q1": 33,
+    "2010Q1": 33,
+    "2011Q1": 33,
+    "2012Q1": 32,
+    "2013Q1": 31,
+    "2014Q1": 32,
+    "2015Q1": 29,
+    "2016Q1": 31,
+    "2017Q1": 30,
+    "2018Q1": 30,
+    "2019Q1": 29
+  },
+  "all_2008_2019": {
+    "window": "2008Q1-2019Q4",
+    "n_origins": 48,
+    "mean_loss_untrained_pct2": 0.4122127112459044,
+    "mean_loss_trained_pct2": 0.35768041131640427,
+    "loss_diff_pct2": -0.0545322999295002,
+    "loss_diff_ci90": [
+      -0.08035309555238244,
+      -0.028711504306617956
+    ],
+    "origin_wins": 32,
+    "start_wins_of_33": 33,
+    "gdp_rmse_ratio_untrained_vs_ar1": 1.0621711562993237,
+    "gdp_rmse_ratio_trained_vs_ar1": 1.0158435936962733,
+    "cons_q24_rmse_ratio_untrained_vs_ar1": 1.128690838119745,
+    "cons_q24_rmse_ratio_trained_vs_ar1": 0.989536332097224,
+    "cons_q14_rmse_ratio_untrained_vs_ar1": 1.2248732444893882,
+    "cons_q14_rmse_ratio_trained_vs_ar1": 1.0516378497439305
+  },
+  "early_2008_2014": {
+    "window": "2008Q1-2014Q4",
+    "n_origins": 28,
+    "mean_loss_untrained_pct2": 0.43627213640659807,
+    "mean_loss_trained_pct2": 0.39934833458209773,
+    "loss_diff_pct2": -0.03692380182450027,
+    "loss_diff_ci90": [
+      -0.0714643736426945,
+      -0.002383230006306039
+    ],
+    "origin_wins": 19,
+    "start_wins_of_33": 33,
+    "gdp_rmse_ratio_untrained_vs_ar1": 0.9381280359984576,
+    "gdp_rmse_ratio_trained_vs_ar1": 0.917719496158103,
+    "cons_q24_rmse_ratio_untrained_vs_ar1": 1.048899566301883,
+    "cons_q24_rmse_ratio_trained_vs_ar1": 0.9557103569300501,
+    "cons_q14_rmse_ratio_untrained_vs_ar1": 1.145896337808298,
+    "cons_q14_rmse_ratio_trained_vs_ar1": 1.0015960630492116
+  },
+  "late_2015_2019": {
+    "window": "2015Q1-2019Q4",
+    "n_origins": 20,
+    "mean_loss_untrained_pct2": 0.36039241089979535,
+    "mean_loss_trained_pct2": 0.2679341150518337,
+    "loss_diff_pct2": -0.09245829584796156,
+    "loss_diff_ci90": [
+      -0.11988779314139449,
+      -0.06502879855452863
+    ],
+    "origin_wins": 13,
+    "start_wins_of_33": 29,
+    "gdp_rmse_ratio_untrained_vs_ar1": 1.971965942877896,
+    "gdp_rmse_ratio_trained_vs_ar1": 1.7727741518823996,
+    "cons_q24_rmse_ratio_untrained_vs_ar1": 1.513787575853253,
+    "cons_q24_rmse_ratio_trained_vs_ar1": 1.1681392576486072,
+    "cons_q14_rmse_ratio_untrained_vs_ar1": 1.6131079544094489,
+    "cons_q14_rmse_ratio_trained_vs_ar1": 1.3078862843305545
+  }
+}

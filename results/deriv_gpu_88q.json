@@ -1,0 +1,17 @@
+{
+  "device": "cuda:0",
+  "origin": "2008Q3",
+  "n_groups": 7,
+  "n_scalars": 41,
+  "n_scored_cells": 20,
+  "fwd4_compile_s": 0.934587090043351,
+  "jac4_compile_s": 19.4800709799747,
+  "fwd4_s": 0.00013148480793461202,
+  "jac4_s": 0.033774214400909844,
+  "jac_to_fwd_ratio": 256.8678080109902,
+  "fd_onesided_sims": 42,
+  "fd_onesided_speedup": 0.16350822754014785,
+  "all_finite": true,
+  "fwd88_compile_s": 4.030280194943771,
+  "fwd88_s": 0.20502928300993517
+}

@@ -1,0 +1,15 @@
+{
+  "label": "CPU4_2019Q1",
+  "device": "cpu:0",
+  "origin": "2008Q3",
+  "n_groups": 16,
+  "n_scalars": 84,
+  "fwd_s": 0.01810095279943198,
+  "vg_s": 0.051342556206509474,
+  "vg_to_fwd": 2.836456001814481,
+  "jac8_s": 0.17216924719978124,
+  "jac8_to_fwd": 9.511612405573702,
+  "fd_onesided_sims": 85,
+  "jac8_speedup_vs_fd1": 8.936444881857351,
+  "all_finite": true
+}

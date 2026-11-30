@@ -1,0 +1,127 @@
+{
+  "gpu": "NVIDIA GH200",
+  "horizon_scaling": [
+    {
+      "T": 4,
+      "agents": 38219,
+      "fwd_ms": 9.48,
+      "vg_ms": 26.44,
+      "ratio": 2.79,
+      "peak_gb": 3.885,
+      "all_finite": true
+    },
+    {
+      "T": 8,
+      "agents": 38219,
+      "fwd_ms": 18.89,
+      "vg_ms": 51.03,
+      "ratio": 2.7,
+      "peak_gb": 3.885,
+      "all_finite": true
+    },
+    {
+      "T": 16,
+      "agents": 38219,
+      "fwd_ms": 37.1,
+      "vg_ms": 99.48,
+      "ratio": 2.68,
+      "peak_gb": 3.885,
+      "all_finite": true
+    },
+    {
+      "T": 32,
+      "agents": 38219,
+      "fwd_ms": 73.55,
+      "vg_ms": 197.0,
+      "ratio": 2.68,
+      "peak_gb": 3.885,
+      "all_finite": true
+    },
+    {
+      "T": 64,
+      "agents": 38219,
+      "fwd_ms": 149.03,
+      "vg_ms": 391.59,
+      "ratio": 2.63,
+      "peak_gb": 5.628,
+      "all_finite": true
+    },
+    {
+      "T": 88,
+      "agents": 38219,
+      "fwd_ms": 201.8,
+      "vg_ms": 536.82,
+      "ratio": 2.66,
+      "peak_gb": 6.971,
+      "all_finite": true
+    }
+  ],
+  "population_scaling": [
+    {
+      "scale": 0.25,
+      "agents": 9577,
+      "firms": 1620,
+      "households": 7920,
+      "fwd_ms": 4.74,
+      "vg_ms": 17.33,
+      "ratio": 3.65,
+      "peak_gb": 6.971,
+      "all_finite": true
+    },
+    {
+      "scale": 0.5,
+      "agents": 19128,
+      "firms": 3240,
+      "households": 15851,
+      "fwd_ms": 6.63,
+      "vg_ms": 21.9,
+      "ratio": 3.3,
+      "peak_gb": 6.971,
+      "all_finite": true
+    },
+    {
+      "scale": 1.0,
+      "agents": 38219,
+      "firms": 6480,
+      "households": 31702,
+      "fwd_ms": 9.69,
+      "vg_ms": 26.42,
+      "ratio": 2.73,
+      "peak_gb": 6.971,
+      "all_finite": true
+    },
+    {
+      "scale": 2.0,
+      "agents": 76401,
+      "firms": 12960,
+      "households": 63404,
+      "fwd_ms": 12.68,
+      "vg_ms": 29.32,
+      "ratio": 2.31,
+      "peak_gb": 6.971,
+      "all_finite": true
+    },
+    {
+      "scale": 4.0,
+      "agents": 152765,
+      "firms": 25920,
+      "households": 126808,
+      "fwd_ms": 11.37,
+      "vg_ms": 30.19,
+      "ratio": 2.66,
+      "peak_gb": 6.971,
+      "all_finite": true
+    },
+    {
+      "scale": 8.0,
+      "agents": 305493,
+      "firms": 51840,
+      "households": 253616,
+      "fwd_ms": 14.92,
+      "vg_ms": 35.58,
+      "ratio": 2.39,
+      "peak_gb": 6.971,
+      "all_finite": true
+    }
+  ]
+}

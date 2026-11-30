@@ -1,0 +1,162 @@
+{
+  "refit": "2019Q1",
+  "D": 84,
+  "n_groups": 16,
+  "singular_values_top15": [
+    169.5709,
+    103.2302,
+    44.9236,
+    21.521,
+    13.2421,
+    11.9003,
+    8.0661,
+    5.5639,
+    5.0744,
+    4.0754,
+    3.2953,
+    2.935,
+    2.5767,
+    2.3159,
+    2.0786
+  ],
+  "sigma_max": 169.5709,
+  "above_10pct_sigma_max": 4,
+  "above_1pct_sigma_max": 15,
+  "twin_n_runs": 12,
+  "twin_closer_count": 12,
+  "twin_farther_count": 0,
+  "twin_runs": [
+    {
+      "start": 1,
+      "status": "converged",
+      "steps": 9,
+      "F_start": 369.2320157646886,
+      "F_end": 10.74364965035554,
+      "dist_start": 2.7139,
+      "dist_end": 2.5454,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 2,
+      "status": "converged",
+      "steps": 9,
+      "F_start": 3248.6808599643073,
+      "F_end": 13.51951695760238,
+      "dist_start": 2.9258,
+      "dist_end": 2.6424,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 3,
+      "status": "converged",
+      "steps": 10,
+      "F_start": 5871.112526749358,
+      "F_end": 12.67618009949273,
+      "dist_start": 2.7537,
+      "dist_end": 2.3827,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 4,
+      "status": "converged",
+      "steps": 9,
+      "F_start": 1532.8754410923436,
+      "F_end": 18.116406315794382,
+      "dist_start": 2.8901,
+      "dist_end": 2.3339,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 5,
+      "status": "converged",
+      "steps": 10,
+      "F_start": 671.6912088245679,
+      "F_end": 22.491754300123745,
+      "dist_start": 2.9247,
+      "dist_end": 2.2787,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 6,
+      "status": "converged",
+      "steps": 8,
+      "F_start": 520.0032739682417,
+      "F_end": 13.0942384865107,
+      "dist_start": 2.7186,
+      "dist_end": 2.5623,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 7,
+      "status": "converged",
+      "steps": 9,
+      "F_start": 111.6760941000703,
+      "F_end": 16.702878655449872,
+      "dist_start": 3.074,
+      "dist_end": 2.7567,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 8,
+      "status": "converged",
+      "steps": 12,
+      "F_start": 7696.412613507044,
+      "F_end": 16.97832358294117,
+      "dist_start": 3.0351,
+      "dist_end": 2.5416,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 9,
+      "status": "converged",
+      "steps": 10,
+      "F_start": 889.8741763712706,
+      "F_end": 17.478154576167572,
+      "dist_start": 2.6099,
+      "dist_end": 2.3551,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 10,
+      "status": "converged",
+      "steps": 10,
+      "F_start": 559.8405424734835,
+      "F_end": 20.851286840459142,
+      "dist_start": 3.3003,
+      "dist_end": 2.5269,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 11,
+      "status": "converged",
+      "steps": 9,
+      "F_start": 1102.2896286317145,
+      "F_end": 12.171358495452308,
+      "dist_start": 2.7952,
+      "dist_end": 2.4362,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    },
+    {
+      "start": 12,
+      "status": "converged",
+      "steps": 16,
+      "F_start": 3763.935687150455,
+      "F_end": 19.05300628418359,
+      "dist_start": 2.8981,
+      "dist_end": 2.3824,
+      "closer_to_truth": true,
+      "farther_from_truth": false
+    }
+  ]
+}

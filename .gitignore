@@ -1,0 +1,21 @@
+# Python / build
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Strictly block any binary state dumps, secrets, or proprietary microdata
+*.npz
+*.pkl
+*.parquet
+*.env
+.env*
+*.key
+*.pem
+hfcs/
+compustat/
+orbis/
+raw_data/
+sealed/

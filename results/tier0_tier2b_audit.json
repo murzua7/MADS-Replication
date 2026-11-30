@@ -1,0 +1,653 @@
+{
+  "origin": "2019Q4",
+  "horizon": 4,
+  "n_trained_starts": 33,
+  "c5_confinement_passed": true,
+  "tier1_source_audit": {
+    "total_table_entries": 214,
+    "table_rule_faults": [],
+    "source_owed_total": 13,
+    "superseded_by_dated_tables": [
+      "capacity_utilisation"
+    ],
+    "remaining_source_owed": [
+      "capital_adequacy_ratio",
+      "housing_price_to_income_quarters",
+      "hh_housing_wealth_share_of_income",
+      "labour_policy.smic",
+      "npl_baseline",
+      "tax_capital_gains",
+      "tax_property",
+      "govt_bond_bank_share",
+      "govt_investment_share",
+      "hh_dwelling_mix",
+      "social_housing_discount",
+      "subsidy_share"
+    ],
+    "remaining_count": 12
+  },
+  "tier0_balance_untrained_s00": {
+    "fault_count": 0,
+    "fault_names": [],
+    "gap_count": 0,
+    "gap_departures": []
+  },
+  "tier0_balance_trained_sample": {
+    "s00": {
+      "fault_count": 0,
+      "fault_names": [],
+      "gap_count": 0,
+      "gap_departures": []
+    },
+    "s01": {
+      "fault_count": 0,
+      "fault_names": [],
+      "gap_count": 0,
+      "gap_departures": []
+    },
+    "s10": {
+      "fault_count": 0,
+      "fault_names": [],
+      "gap_count": 0,
+      "gap_departures": []
+    },
+    "s20": {
+      "fault_count": 0,
+      "fault_names": [],
+      "gap_count": 0,
+      "gap_departures": []
+    }
+  },
+  "tier2b_untrained_s00": {
+    "firm_top20_output_share": 0.663,
+    "firm_concentration_pass": true,
+    "engel_bottom20_cons_share": 0.7215,
+    "engel_top20_cons_share": 0.7102,
+    "engel_gradient_pass": true,
+    "peak_npl_pct": 2.53,
+    "npl_realism_pass": true,
+    "macro_stability_pass": true,
+    "all_tier2b_pass": true,
+    "fields_used": {
+      "firm_output": "output",
+      "hh_consumption": "consumption",
+      "hh_income": "income"
+    }
+  },
+  "tier2b_trained_summary": {
+    "all_pass_count": 33,
+    "firm_conc_pass_count": 33,
+    "engel_pass_count": 33,
+    "npl_pass_count": 33,
+    "macro_stable_pass_count": 33,
+    "firm_top20_share_mean": 0.6574,
+    "engel_bot20_mean": 0.7274,
+    "engel_top20_mean": 0.7142,
+    "peak_npl_pct_mean": 2.52,
+    "peak_npl_pct_max": 2.52
+  },
+  "tier2b_trained_starts": [
+    {
+      "firm_top20_output_share": 0.6584,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7261,
+      "engel_top20_cons_share": 0.7131,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 0
+    },
+    {
+      "firm_top20_output_share": 0.6576,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.727,
+      "engel_top20_cons_share": 0.7141,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 1
+    },
+    {
+      "firm_top20_output_share": 0.6625,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7197,
+      "engel_top20_cons_share": 0.7061,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 2
+    },
+    {
+      "firm_top20_output_share": 0.6596,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7254,
+      "engel_top20_cons_share": 0.7141,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 3
+    },
+    {
+      "firm_top20_output_share": 0.6534,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7292,
+      "engel_top20_cons_share": 0.7152,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 4
+    },
+    {
+      "firm_top20_output_share": 0.6618,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7271,
+      "engel_top20_cons_share": 0.7132,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 5
+    },
+    {
+      "firm_top20_output_share": 0.663,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7226,
+      "engel_top20_cons_share": 0.7107,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 6
+    },
+    {
+      "firm_top20_output_share": 0.6535,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7305,
+      "engel_top20_cons_share": 0.7173,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 7
+    },
+    {
+      "firm_top20_output_share": 0.6595,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7236,
+      "engel_top20_cons_share": 0.7102,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 8
+    },
+    {
+      "firm_top20_output_share": 0.6559,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7316,
+      "engel_top20_cons_share": 0.7184,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 9
+    },
+    {
+      "firm_top20_output_share": 0.6521,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7318,
+      "engel_top20_cons_share": 0.7175,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 10
+    },
+    {
+      "firm_top20_output_share": 0.6602,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7241,
+      "engel_top20_cons_share": 0.7124,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 11
+    },
+    {
+      "firm_top20_output_share": 0.6584,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7271,
+      "engel_top20_cons_share": 0.7132,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 12
+    },
+    {
+      "firm_top20_output_share": 0.6529,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7292,
+      "engel_top20_cons_share": 0.7159,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 13
+    },
+    {
+      "firm_top20_output_share": 0.6569,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7276,
+      "engel_top20_cons_share": 0.7141,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 14
+    },
+    {
+      "firm_top20_output_share": 0.6572,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7294,
+      "engel_top20_cons_share": 0.7153,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 15
+    },
+    {
+      "firm_top20_output_share": 0.6555,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.728,
+      "engel_top20_cons_share": 0.7161,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 16
+    },
+    {
+      "firm_top20_output_share": 0.6525,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7329,
+      "engel_top20_cons_share": 0.7186,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 17
+    },
+    {
+      "firm_top20_output_share": 0.6577,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7241,
+      "engel_top20_cons_share": 0.7105,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 18
+    },
+    {
+      "firm_top20_output_share": 0.6558,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7264,
+      "engel_top20_cons_share": 0.7131,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 19
+    },
+    {
+      "firm_top20_output_share": 0.6575,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7268,
+      "engel_top20_cons_share": 0.7125,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 20
+    },
+    {
+      "firm_top20_output_share": 0.6498,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7377,
+      "engel_top20_cons_share": 0.7223,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 21
+    },
+    {
+      "firm_top20_output_share": 0.6534,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7317,
+      "engel_top20_cons_share": 0.7198,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 22
+    },
+    {
+      "firm_top20_output_share": 0.6579,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7274,
+      "engel_top20_cons_share": 0.7149,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 23
+    },
+    {
+      "firm_top20_output_share": 0.6568,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7275,
+      "engel_top20_cons_share": 0.7151,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 24
+    },
+    {
+      "firm_top20_output_share": 0.6614,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7214,
+      "engel_top20_cons_share": 0.7083,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 25
+    },
+    {
+      "firm_top20_output_share": 0.6615,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7207,
+      "engel_top20_cons_share": 0.7089,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 26
+    },
+    {
+      "firm_top20_output_share": 0.6592,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7237,
+      "engel_top20_cons_share": 0.7122,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 27
+    },
+    {
+      "firm_top20_output_share": 0.6604,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7269,
+      "engel_top20_cons_share": 0.7142,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 28
+    },
+    {
+      "firm_top20_output_share": 0.6546,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7321,
+      "engel_top20_cons_share": 0.7171,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 29
+    },
+    {
+      "firm_top20_output_share": 0.6582,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7299,
+      "engel_top20_cons_share": 0.7167,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 30
+    },
+    {
+      "firm_top20_output_share": 0.6662,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7228,
+      "engel_top20_cons_share": 0.7101,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 31
+    },
+    {
+      "firm_top20_output_share": 0.6538,
+      "firm_concentration_pass": true,
+      "engel_bottom20_cons_share": 0.7322,
+      "engel_top20_cons_share": 0.7188,
+      "engel_gradient_pass": true,
+      "peak_npl_pct": 2.52,
+      "npl_realism_pass": true,
+      "macro_stability_pass": true,
+      "all_tier2b_pass": true,
+      "fields_used": {
+        "firm_output": "output",
+        "hh_consumption": "consumption",
+        "hh_income": "income"
+      },
+      "start": 32
+    }
+  ],
+  "wall_s": 52.76
+}

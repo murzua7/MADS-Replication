@@ -1,0 +1,15 @@
+{
+  "label": "GPU_2019Q1",
+  "device": "cuda:0",
+  "origin": "2008Q3",
+  "n_groups": 16,
+  "n_scalars": 84,
+  "fwd_s": 0.009968174388632178,
+  "vg_s": 0.025448701018467544,
+  "vg_to_fwd": 2.5529951650414078,
+  "jac8_s": 0.027936061401851474,
+  "jac8_to_fwd": 2.802525348443952,
+  "fd_onesided_sims": 85,
+  "jac8_speedup_vs_fd1": 30.32978811313682,
+  "all_finite": true
+}

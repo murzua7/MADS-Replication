@@ -1,0 +1,80 @@
+{
+  "refit": "2019Q1",
+  "n_starts": 5,
+  "n_oos_origins": 4,
+  "n_unlocked_temps": 1,
+  "unlocked_temp_keys": [
+    "config.market_share_temperature"
+  ],
+  "mean_confined_train": 252.2782,
+  "mean_confined_oos": 180.7315,
+  "mean_unconf_temp_train": 251.5012,
+  "mean_unconf_temp_oos": 180.5048,
+  "mean_max_temp_drift": 1.904,
+  "mean_unconf_add_train": 20.099,
+  "mean_unconf_add_oos": 162.2287,
+  "mean_unconf_add_gdp_gap_pp": 1.344,
+  "mean_unconf_add_cons_gap_pp": 0.261,
+  "starts": [
+    {
+      "start": 0,
+      "confined_train_loss": 264.381,
+      "confined_oos_loss": 184.9502,
+      "unconf_temp_train_loss": 263.956,
+      "unconf_temp_oos_loss": 184.7183,
+      "max_temp_drift_factor": 1.943,
+      "unconf_add_train_loss": 20.4489,
+      "unconf_add_oos_loss": 162.799,
+      "unconf_add_gdp_gap_pp": 1.514,
+      "unconf_add_cons_gap_pp": 0.138
+    },
+    {
+      "start": 1,
+      "confined_train_loss": 315.7347,
+      "confined_oos_loss": 180.399,
+      "unconf_temp_train_loss": 315.595,
+      "unconf_temp_oos_loss": 180.283,
+      "max_temp_drift_factor": 1.823,
+      "unconf_add_train_loss": 19.7045,
+      "unconf_add_oos_loss": 160.5922,
+      "unconf_add_gdp_gap_pp": 1.425,
+      "unconf_add_cons_gap_pp": 0.16
+    },
+    {
+      "start": 2,
+      "confined_train_loss": 220.9309,
+      "confined_oos_loss": 181.9597,
+      "unconf_temp_train_loss": 219.8083,
+      "unconf_temp_oos_loss": 181.4735,
+      "max_temp_drift_factor": 1.815,
+      "unconf_add_train_loss": 20.4083,
+      "unconf_add_oos_loss": 163.525,
+      "unconf_add_gdp_gap_pp": 1.634,
+      "unconf_add_cons_gap_pp": 0.19
+    },
+    {
+      "start": 3,
+      "confined_train_loss": 279.462,
+      "confined_oos_loss": 188.3204,
+      "unconf_temp_train_loss": 277.7381,
+      "unconf_temp_oos_loss": 187.914,
+      "max_temp_drift_factor": 2.573,
+      "unconf_add_train_loss": 20.0017,
+      "unconf_add_oos_loss": 163.5108,
+      "unconf_add_gdp_gap_pp": 1.317,
+      "unconf_add_cons_gap_pp": 0.635
+    },
+    {
+      "start": 4,
+      "confined_train_loss": 180.8825,
+      "confined_oos_loss": 168.0282,
+      "unconf_temp_train_loss": 180.4084,
+      "unconf_temp_oos_loss": 168.1353,
+      "max_temp_drift_factor": 1.365,
+      "unconf_add_train_loss": 19.9318,
+      "unconf_add_oos_loss": 160.7164,
+      "unconf_add_gdp_gap_pp": 0.832,
+      "unconf_add_cons_gap_pp": 0.181
+    }
+  ]
+}
