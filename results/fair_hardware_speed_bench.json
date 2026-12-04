@@ -1,0 +1,147 @@
+{
+  "description": "Same-server hardware-fair speed comparison between DABS (JAX, 38,219 agents, 84 parameters, 58 historical origins <= 2018Q4) and Wiese et al. (2024) public Python/Numba code for France (scale=1,000, many_firms=True, 7 parameters, 12-quarter calibration horizon), measured sequentially on one isolated dual-socket server.",
+  "hardware": {
+    "cpu_model": "Dual Intel Xeon Platinum 8558 (2 x 48 = 96 physical cores, 192 hardware threads)",
+    "cpu_tdp_watts": 700,
+    "gpu_model": "NVIDIA H200 SXM (141 GB HBM3e)",
+    "gpu_tdp_watts": 700
+  },
+  "dabs_problem": {
+    "refit": "2019Q1",
+    "n_agents": 38219,
+    "firms": 6480,
+    "households": 31702,
+    "banks": 34,
+    "institutions": 3,
+    "n_groups": 16,
+    "n_scalars": 84,
+    "n_train_origins": 58,
+    "simulated_quarters_per_eval": 232,
+    "step_parity_cpu_vs_gpu_5_of_5": true,
+    "step_counts_starts_0_to_4": [19, 32, 24, 20, 21]
+  },
+  "dabs_h200_gpu": {
+    "fwd4_ms": 12.802,
+    "vg4_ms": 33.285,
+    "vg4_to_fwd": 2.6,
+    "fwd88_s": 0.2275,
+    "all_finite": true,
+    "n_starts_timed": 5,
+    "all_converged": true,
+    "cold_start0_s": 375.095,
+    "cold_start0_min": 6.252,
+    "warm_median_s": 54.125,
+    "warm_median_min": 0.902,
+    "starts_s": [375.095, 56.43, 52.507, 53.165, 55.085],
+    "derived_33_starts_serial_min": 35.12,
+    "derived_33_starts_serial_gpu_hours": 0.585
+  },
+  "dabs_xeon_cpu": {
+    "core_1": {
+      "fwd4_ms": 57.75,
+      "vg4_ms": 321.07,
+      "vg4_to_fwd": 5.56,
+      "fwd88_s": 1.0723,
+      "all_finite": true
+    },
+    "cores_4": {
+      "fwd4_ms": 124.65,
+      "vg4_ms": 446.09,
+      "vg4_to_fwd": 3.58,
+      "fwd88_s": 2.2159,
+      "all_finite": true
+    },
+    "cores_16": {
+      "fwd4_ms": 100.83,
+      "vg4_ms": 373.6,
+      "fwd88_s": 1.8039,
+      "start0_s": 1389.59,
+      "start0_min": 23.16,
+      "start1_s": 1799.83,
+      "start1_min": 30.0,
+      "all_finite": true
+    },
+    "cores_64": {
+      "solo_start0_s": 1374.7,
+      "solo_start0_min": 22.91,
+      "parallel_4x16_starts": [0, 2, 3, 4],
+      "parallel_4x16_batch_wall_s": 1999.99,
+      "parallel_4x16_batch_wall_min": 33.33,
+      "parallel_4x16_eff_s_per_start": 500.0,
+      "parallel_4x16_eff_min_per_start": 8.33,
+      "derived_33_starts_wave_hours": 4.93,
+      "derived_33_starts_mean_hours": 4.58
+    },
+    "cores_96_700w": {
+      "parallel_6x16_starts": [0, 2, 3, 4, 5, 6],
+      "parallel_6x16_steps": [19, 24, 20, 21, 19, 17],
+      "parallel_6x16_batch_wall_s": 1711.86,
+      "parallel_6x16_batch_wall_min": 28.53,
+      "parallel_6x16_eff_s_per_start": 285.31,
+      "parallel_6x16_eff_min_per_start": 4.76,
+      "derived_33_starts_wave_min": 168.25,
+      "derived_33_starts_wave_hours": 2.804,
+      "derived_33_starts_wave_core_hours": 269.2,
+      "derived_33_starts_mean_hours": 2.62
+    }
+  },
+  "wiese_xeon_cpu": {
+    "config": "France 2014Q1, scale=1,000, many_firms=True, 12-quarter calibration horizon",
+    "core_1": {
+      "sim_12q_median_s": 6.34,
+      "sim_12q_mean_s": 6.668,
+      "sim_88q_median_s": 39.838,
+      "sim_88q_mean_s": 41.384
+    },
+    "cores_64": {
+      "draws_per_sec": 5.26,
+      "scaling_efficiency": 0.55,
+      "derived_20k_total_min": 64.7,
+      "derived_1M_sim_hours": 52.81,
+      "derived_1M_total_hours": 53.76,
+      "derived_8M_total_hours": 430.0
+    },
+    "cores_96_700w_peak": {
+      "draws_per_sec": 6.9,
+      "scaling_efficiency": 0.48,
+      "derived_20k_sim_min": 48.32,
+      "derived_20k_total_min": 49.68,
+      "derived_1M_sim_hours": 40.26,
+      "derived_1M_total_hours": 41.2,
+      "derived_1M_core_hours": 3955.5,
+      "derived_8M_total_hours": 329.6,
+      "derived_8M_core_hours": 31644.0
+    },
+    "threads_192_smt": {
+      "draws_per_sec": 5.76,
+      "scaling_efficiency": 0.2,
+      "note": "Hyperthreading degrades throughput relative to 96 physical cores due to memory-bandwidth contention."
+    },
+    "sbi_maf_training": {
+      "architecture": "Wiese et al. Appendix B.1 MAF (5 transforms, 50 hidden features, batch_size=200, lr=5e-4, stop=20)",
+      "n20k_cpu32_s": 82.2,
+      "n20k_cpu32_epochs": 146,
+      "n100k_cpu32_s": 340.5,
+      "n100k_cpu32_epochs": 129,
+      "n20k_h200_gpu_s": 526.9,
+      "n20k_h200_gpu_epochs": 205,
+      "gpu_slowdown_vs_cpu_20k": 6.41,
+      "derived_1M_cpu32_hours": 0.946
+    }
+  },
+  "speedups": {
+    "rollout_88q_1core_vs_1core_median": 37.2,
+    "rollout_88q_1core_vs_1core_mean": 38.6,
+    "rollout_88q_h200_vs_1core_median": 175.1,
+    "same_cpu_64c_solo_start_vs_1_to_8_combos": [141, 1126],
+    "same_cpu_64c_par_start_vs_1_to_8_combos": [387, 3096],
+    "same_cpu_64c_all33_wave_vs_1_to_8_combos": [10.9, 87.3],
+    "same_cpu_96c_par_start_vs_1_to_8_combos": [520, 4159],
+    "same_cpu_96c_all33_wave_vs_1_to_8_combos": [14.7, 117.6],
+    "power_matched_700w_h200_warm_vs_1_to_8_combos": [2741, 21924],
+    "power_matched_700w_h200_cold_vs_1_to_8_combos": [395, 3164],
+    "power_matched_700w_h200_all33_vs_1_to_8_combos": [70.4, 563.5],
+    "gpu_vs_96c_cpu_hardware_factor_per_start": 5.27,
+    "gpu_vs_96c_cpu_hardware_factor_all33_wave": 4.79
+  }
+}

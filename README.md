@@ -26,6 +26,7 @@ MADS-Replication/
 │   ├── scaling_bench.json                        # Section 5.1 & Fig. 4: Horizon & population scaling
 │   ├── building_scores.json                      # Section 5.2 & Table 2: 12 rolling refits, 48 origins
 │   ├── forecast_baselines.json                   # Section 5.2 & Table 2: VAR(1), VAR(2), GRU-RNN, NK-DSGE
+│   ├── fair_hardware_speed_bench.json            # Section 5.2 & Table 3: Same-server 700W H200 & 96-core Xeon timings
 │   ├── tier0_tier2b_audit.json                   # Section 5.2: Tier-0 balance gate & Tier-2 regularities
 │   ├── spectrum_and_twin.json                    # Section 2.5 & 6: Jacobian spectrum & 12-start twin
 │   ├── confinement_ablation.json                 # Section 5.2 & Table 4: C5 confinement ablation
@@ -64,6 +65,7 @@ python scripts/run_forecast_baselines.py \
 | Section 5.1 Derivative cost & CMA-ES | `deriv_gpu_2019Q1.json`, `deriv_cpu4_2019Q1.json`, `deriv_gpu_88q.json`, `cmaes_summary.json` | `verify_paper_tables.py` |
 | Figure 4 (`sim_scaling.pdf`) | `scaling_bench.json` | `reproduce_figures.py` |
 | Table 2 (DABS & baselines) | `building_scores.json`, `forecast_baselines.json` | `run_forecast_baselines.py`, `verify_paper_tables.py` |
+| Table 3 (Same-server speed benchmark) | `fair_hardware_speed_bench.json` | `verify_paper_tables.py` |
 | Table 4 (Confinement ablation) | `confinement_ablation.json` | `verify_paper_tables.py` |
 | Section 5.2 Neural Tier-3 & Audits | `neural_tier3.json`, `tier0_tier2b_audit.json`, `spectrum_and_twin.json` | `verify_paper_tables.py` |
 | Figures 5 & 6 (`sim_policy_france.pdf`, `sim_conformal_france.pdf`) | `france_policy_suite.json` | `reproduce_figures.py` |

@@ -27,6 +27,7 @@ def main() -> None:
     nt = load("neural_tier3.json")
     ps = load("france_policy_suite.json")
     st = load("stress_2019Q4.json")
+    fh = load("fair_hardware_speed_bench.json")
 
     print("=== Section 5.1: Derivative Cost & Scaling ===")
     print(f"GH200 4q fwd={dg['fwd_s']*1000:.2f} ms, vg={dg['vg_s']*1000:.2f} ms ({dg['vg_to_fwd']:.2f}x), "
@@ -62,6 +63,28 @@ def main() -> None:
               f"VAR1={f['var1_gdp_ratio']:.3f} GRU={f['rnn_gdp_ratio']:.3f} DSGE={f['dsge_gdp_ratio']:.3f}")
         print(f"  Cons: Untr={b['cons_q14_rmse_ratio_untrained_vs_ar1']:.3f} DABS={b['cons_q14_rmse_ratio_trained_vs_ar1']:.3f} "
               f"VAR1={f['var1_cons_ratio']:.3f} GRU={f['rnn_cons_ratio']:.3f} DSGE={f['dsge_cons_ratio']:.3f}")
+
+    print("\n=== Section 5.2 & Table 3: Same-Server Hardware-Fair Speed Comparison ===")
+    assert fh["dabs_problem"]["step_parity_cpu_vs_gpu_5_of_5"] is True
+    dg_h = fh["dabs_h200_gpu"]
+    dc_96 = fh["dabs_xeon_cpu"]["cores_96_700w"]
+    dc_1 = fh["dabs_xeon_cpu"]["core_1"]
+    wc_96 = fh["wiese_xeon_cpu"]["cores_96_700w_peak"]
+    wc_1 = fh["wiese_xeon_cpu"]["core_1"]
+    sp_f = fh["speedups"]
+    print(f"88q rollout (1 core): DABS={dc_1['fwd88_s']:.3f}s vs Wiese={wc_1['sim_88q_median_s']:.2f}s "
+          f"({sp_f['rollout_88q_1core_vs_1core_median']:.1f}x); DABS H200={dg_h['fwd88_s']:.3f}s ({sp_f['rollout_88q_h200_vs_1core_median']:.1f}x)")
+    print(f"Same 96 Xeon cores (700W, 0 GPU): DABS {dc_96['parallel_6x16_eff_min_per_start']:.2f}m/start "
+          f"({dc_96['derived_33_starts_wave_hours']:.2f}h 33 starts) vs Wiese {wc_96['derived_1M_total_hours']:.1f}h / "
+          f"{wc_96['derived_8M_total_hours']:.1f}h -> {sp_f['same_cpu_96c_par_start_vs_1_to_8_combos'][0]}x-"
+          f"{sp_f['same_cpu_96c_par_start_vs_1_to_8_combos'][1]}x (1 start), "
+          f"{sp_f['same_cpu_96c_all33_wave_vs_1_to_8_combos'][0]}x-{sp_f['same_cpu_96c_all33_wave_vs_1_to_8_combos'][1]}x (33 starts)")
+    print(f"Power-matched 700W (1 H200 vs 96 Xeon): DABS {dg_h['warm_median_min']:.2f}m warm "
+          f"({dg_h['cold_start0_min']:.2f}m cold, {dg_h['derived_33_starts_serial_min']:.1f}m 33 starts) -> "
+          f"{sp_f['power_matched_700w_h200_warm_vs_1_to_8_combos'][0]}x-{sp_f['power_matched_700w_h200_warm_vs_1_to_8_combos'][1]}x warm, "
+          f"{sp_f['power_matched_700w_h200_all33_vs_1_to_8_combos'][0]}x-{sp_f['power_matched_700w_h200_all33_vs_1_to_8_combos'][1]}x (33 starts)")
+    print(f"GPU vs 96-core CPU hardware factor: {sp_f['gpu_vs_96c_cpu_hardware_factor_all33_wave']:.2f}x (33 starts) / "
+          f"{sp_f['gpu_vs_96c_cpu_hardware_factor_per_start']:.2f}x (per start)")
 
     print("\n=== Section 5.2 & Table 4: Confinement Ablation & Neural Tier-3 ===")
     print(f"Confined  : train={ca['mean_confined_train']:.2f}, oos={ca['mean_confined_oos']:.2f}, drift=1.000x, gap=0.000 pp")
