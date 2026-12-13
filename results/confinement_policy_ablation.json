@@ -1,0 +1,480 @@
+{
+  "opening": "2019Q4",
+  "horizon": 12,
+  "bit_identity_check": {
+    "no_policy": {
+      "dr_bps_mean_q1_q8": 0.0,
+      "dr_path_bps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "true_total_loss": 122.45,
+      "gdp_q4_pct": -5.3,
+      "gdp_q12_pct": -3.1,
+      "unemp_q4_pp": 4.73,
+      "excess_debt_q12_pp": 12.16
+    },
+    "confined_opt": {
+      "dr_bps_mean_q1_q8": -382.7,
+      "dr_path_bps": [
+        -384.1,
+        -385.9,
+        -385.2,
+        -384.2,
+        -382.9,
+        -381.3,
+        -379.5,
+        -378.1
+      ],
+      "true_total_loss": 64.41,
+      "gdp_q4_pct": -4.98,
+      "gdp_q12_pct": -2.98,
+      "unemp_q4_pp": 4.59,
+      "excess_debt_q12_pp": 0.51
+    },
+    "wall_s": 5.64,
+    "matches_france_policy_suite": true
+  },
+  "part1_historical_poststep_on_paper1_s00": {
+    "corrector_coeffs": {
+      "h1_intercept": 0.007143443565671575,
+      "h1_slope_delta": 0.26859048008529113,
+      "h1_effective_slope": 1.2685904800852912,
+      "pooled_intercept": 0.003995937528023757,
+      "pooled_slope_delta": -0.7851747409712725,
+      "pooled_effective_slope": 0.2148252590287275
+    },
+    "h1_policy_test": {
+      "label": "Historical post-step GDP corrector (h=1)",
+      "corr_intercept": 0.007143,
+      "corr_effective_slope": 1.2686,
+      "perceived_no_policy_gdp_q4_pct": -6.68,
+      "true_no_policy_gdp_q4_pct": -5.3,
+      "perceived_opt_gdp_q4_pct": -6.28,
+      "perceived_opt_loss": 74.23,
+      "mean_abs_gdp_level_gap_pct": 2.369,
+      "max_abs_gdp_level_gap_pct": 5.113,
+      "true_ledger_eval": {
+        "dr_bps_mean_q1_q8": -382.5,
+        "dr_path_bps": [
+          -383.9,
+          -385.8,
+          -385.0,
+          -384.0,
+          -382.7,
+          -381.1,
+          -379.4,
+          -378.0
+        ],
+        "true_total_loss": 64.41,
+        "gdp_q4_pct": -4.98,
+        "gdp_q12_pct": -2.98,
+        "unemp_q4_pp": 4.59,
+        "excess_debt_q12_pp": 0.51
+      },
+      "wall_s": 5.24,
+      "n_nan": 0
+    },
+    "pooled_policy_test": {
+      "label": "Historical post-step GDP corrector (pooled h=1..4)",
+      "corr_intercept": 0.003996,
+      "corr_effective_slope": 0.2148,
+      "perceived_no_policy_gdp_q4_pct": -1.16,
+      "true_no_policy_gdp_q4_pct": -5.3,
+      "perceived_opt_gdp_q4_pct": -1.09,
+      "perceived_opt_loss": 48.54,
+      "mean_abs_gdp_level_gap_pct": 9.919,
+      "max_abs_gdp_level_gap_pct": 16.504,
+      "true_ledger_eval": {
+        "dr_bps_mean_q1_q8": -382.9,
+        "dr_path_bps": [
+          -384.5,
+          -386.2,
+          -385.5,
+          -384.5,
+          -383.2,
+          -381.6,
+          -379.8,
+          -378.3
+        ],
+        "true_total_loss": 64.4,
+        "gdp_q4_pct": -4.98,
+        "gdp_q12_pct": -2.98,
+        "unemp_q4_pp": 4.59,
+        "excess_debt_q12_pp": 0.5
+      },
+      "wall_s": 5.24,
+      "n_nan": 0
+    }
+  },
+  "part2_policy_time_confinement_breaches_on_paper1_s00": {
+    "unlocked_temperature": {
+      "label": "Policy-time unlocked market_share_temperature",
+      "tau_key": "market_share_temperature",
+      "tau_init": 1.0,
+      "tau_end": 5.0,
+      "tau_drift_factor": 5.0,
+      "perceived_policy_loss": 62.46,
+      "true_fixed_temp_eval": {
+        "dr_bps_mean_q1_q8": -381.0,
+        "dr_path_bps": [
+          -383.3,
+          -385.1,
+          -384.2,
+          -383.0,
+          -381.4,
+          -379.3,
+          -376.8,
+          -374.5
+        ],
+        "true_total_loss": 64.44,
+        "gdp_q4_pct": -4.98,
+        "gdp_q12_pct": -2.98,
+        "unemp_q4_pp": 4.59,
+        "excess_debt_q12_pp": 0.55
+      },
+      "max_abs_rate_diff_vs_confined_bps": 3.58,
+      "mean_abs_rate_diff_vs_confined_bps": 1.69,
+      "wall_s": 5.72,
+      "n_nan": 0
+    },
+    "unconfined_poststep_capped_1p344pp": {
+      "label": "Policy-time unconfined post-step corrector (capped at Table 4 1.344 pp/q)",
+      "cap_pp_per_q": 1.344,
+      "perceived_policy_loss": 45.94,
+      "true_ledger_eval": {
+        "dr_bps_mean_q1_q8": -333.8,
+        "dr_path_bps": [
+          -351.5,
+          -341.4,
+          -339.1,
+          -335.2,
+          -331.4,
+          -327.8,
+          -324.0,
+          -320.2
+        ],
+        "true_total_loss": 65.99,
+        "gdp_q4_pct": -4.99,
+        "gdp_q12_pct": -2.98,
+        "unemp_q4_pp": 4.59,
+        "excess_debt_q12_pp": 1.73
+      },
+      "loss_understatement_pct": 30.4,
+      "true_loss_penalty_vs_confined": 1.58,
+      "mean_abs_rate_diff_vs_confined_bps": 48.8,
+      "mean_abs_gdp_gap_injected_pct": 3.82,
+      "q4_gdp_gap_injected_pct": 4.72,
+      "q12_debt_gap_injected_pp": -14.76,
+      "wall_s": 5.67,
+      "n_nan": 0
+    },
+    "unconfined_poststep_unbounded": {
+      "label": "Policy-time unconfined post-step corrector (unbounded)",
+      "cap_pp_per_q": null,
+      "perceived_policy_loss": 45.76,
+      "true_ledger_eval": {
+        "dr_bps_mean_q1_q8": -332.0,
+        "dr_path_bps": [
+          -347.5,
+          -334.1,
+          -333.5,
+          -332.0,
+          -330.3,
+          -328.5,
+          -326.3,
+          -323.8
+        ],
+        "true_total_loss": 66.12,
+        "gdp_q4_pct": -4.99,
+        "gdp_q12_pct": -2.98,
+        "unemp_q4_pp": 4.59,
+        "excess_debt_q12_pp": 1.78
+      },
+      "loss_understatement_pct": 30.8,
+      "true_loss_penalty_vs_confined": 1.71,
+      "mean_abs_rate_diff_vs_confined_bps": 50.6,
+      "mean_abs_gdp_gap_injected_pct": 3.85,
+      "q4_gdp_gap_injected_pct": 4.99,
+      "q12_debt_gap_injected_pp": -16.07,
+      "wall_s": 5.23,
+      "n_nan": 0
+    }
+  },
+  "part3_table4_5start_propagation_to_policy": {
+    "n_starts": 5,
+    "mean_train_tau_drift": 1.904,
+    "mean_unconf_temp_rate_diff_bps": 28.68,
+    "mean_poststep_effective_slope": 1.0321,
+    "mean_poststep_gdp_level_gap_pct": 0.966,
+    "mean_poststep_rate_diff_bps": 0.09,
+    "starts": [
+      {
+        "start": 0,
+        "train_tau_drift_factor": 1.943,
+        "confined_opt": {
+          "dr_bps_mean_q1_q8": -388.6,
+          "dr_path_bps": [
+            -389.3,
+            -389.1,
+            -389.5,
+            -388.7,
+            -389.0,
+            -387.2,
+            -388.8,
+            -387.3
+          ],
+          "true_total_loss": 116.16,
+          "gdp_q4_pct": -7.04,
+          "gdp_q12_pct": -6.27,
+          "unemp_q4_pp": 5.67,
+          "excess_debt_q12_pp": 5.01
+        },
+        "unconf_temp_opt_own": {
+          "dr_bps_mean_q1_q8": -388.7,
+          "dr_path_bps": [
+            -389.3,
+            -389.2,
+            -389.5,
+            -388.9,
+            -389.1,
+            -387.5,
+            -388.9,
+            -387.4
+          ],
+          "true_total_loss": 117.56,
+          "gdp_q4_pct": -7.04,
+          "gdp_q12_pct": -6.49,
+          "unemp_q4_pp": 5.59,
+          "excess_debt_q12_pp": 5.41
+        },
+        "unconf_temp_rate_diff_vs_confined_bps": 0.1,
+        "unconf_temp_eval_on_confined_loss": 116.15,
+        "hist_poststep_h1": {
+          "effective_slope": 1.067,
+          "perceived_no_policy_gdp_q4_pct": -7.91,
+          "true_no_policy_gdp_q4_pct": -7.43,
+          "mean_abs_gdp_level_gap_pct": 0.687,
+          "rate_diff_vs_confined_bps": 0.1,
+          "perceived_opt_loss": 121.85,
+          "true_opt_loss": 116.16,
+          "dr_bps_mean_q1_q8": -388.5
+        }
+      },
+      {
+        "start": 1,
+        "train_tau_drift_factor": 1.823,
+        "confined_opt": {
+          "dr_bps_mean_q1_q8": -389.4,
+          "dr_path_bps": [
+            -388.7,
+            -389.5,
+            -389.5,
+            -389.4,
+            -389.4,
+            -389.6,
+            -389.8,
+            -389.4
+          ],
+          "true_total_loss": 119.11,
+          "gdp_q4_pct": -6.14,
+          "gdp_q12_pct": -5.06,
+          "unemp_q4_pp": 5.34,
+          "excess_debt_q12_pp": 4.92
+        },
+        "unconf_temp_opt_own": {
+          "dr_bps_mean_q1_q8": -389.1,
+          "dr_path_bps": [
+            -388.6,
+            -389.3,
+            -389.3,
+            -389.2,
+            -389.1,
+            -389.3,
+            -389.2,
+            -388.9
+          ],
+          "true_total_loss": 109.66,
+          "gdp_q4_pct": -6.12,
+          "gdp_q12_pct": -3.59,
+          "unemp_q4_pp": 5.34,
+          "excess_debt_q12_pp": 3.07
+        },
+        "unconf_temp_rate_diff_vs_confined_bps": 0.3,
+        "unconf_temp_eval_on_confined_loss": 119.13,
+        "hist_poststep_h1": {
+          "effective_slope": 1.004,
+          "perceived_no_policy_gdp_q4_pct": -6.58,
+          "true_no_policy_gdp_q4_pct": -6.56,
+          "mean_abs_gdp_level_gap_pct": 0.867,
+          "rate_diff_vs_confined_bps": 0.0,
+          "perceived_opt_loss": 119.4,
+          "true_opt_loss": 119.11,
+          "dr_bps_mean_q1_q8": -389.4
+        }
+      },
+      {
+        "start": 2,
+        "train_tau_drift_factor": 1.815,
+        "confined_opt": {
+          "dr_bps_mean_q1_q8": -387.9,
+          "dr_path_bps": [
+            -387.8,
+            -390.6,
+            -389.6,
+            -389.6,
+            -386.9,
+            -387.2,
+            -385.4,
+            -386.2
+          ],
+          "true_total_loss": 50.4,
+          "gdp_q4_pct": -7.03,
+          "gdp_q12_pct": -6.12,
+          "unemp_q4_pp": 3.75,
+          "excess_debt_q12_pp": 1.19
+        },
+        "unconf_temp_opt_own": {
+          "dr_bps_mean_q1_q8": -386.3,
+          "dr_path_bps": [
+            -389.2,
+            -391.0,
+            -390.0,
+            -389.7,
+            -385.3,
+            -385.7,
+            -379.4,
+            -380.2
+          ],
+          "true_total_loss": 46.14,
+          "gdp_q4_pct": -7.1,
+          "gdp_q12_pct": -5.83,
+          "unemp_q4_pp": 3.96,
+          "excess_debt_q12_pp": 0.44
+        },
+        "unconf_temp_rate_diff_vs_confined_bps": 2.18,
+        "unconf_temp_eval_on_confined_loss": 50.41,
+        "hist_poststep_h1": {
+          "effective_slope": 0.9219,
+          "perceived_no_policy_gdp_q4_pct": -6.74,
+          "true_no_policy_gdp_q4_pct": -7.29,
+          "mean_abs_gdp_level_gap_pct": 0.71,
+          "rate_diff_vs_confined_bps": 0.05,
+          "perceived_opt_loss": 46.25,
+          "true_opt_loss": 50.4,
+          "dr_bps_mean_q1_q8": -388.0
+        }
+      },
+      {
+        "start": 3,
+        "train_tau_drift_factor": 2.573,
+        "confined_opt": {
+          "dr_bps_mean_q1_q8": -267.4,
+          "dr_path_bps": [
+            -385.1,
+            -390.5,
+            -387.3,
+            -389.5,
+            -383.3,
+            -385.1,
+            193.4,
+            -11.6
+          ],
+          "true_total_loss": 87.24,
+          "gdp_q4_pct": -7.14,
+          "gdp_q12_pct": -3.34,
+          "unemp_q4_pp": 3.11,
+          "excess_debt_q12_pp": 0.15
+        },
+        "unconf_temp_opt_own": {
+          "dr_bps_mean_q1_q8": -217.3,
+          "dr_path_bps": [
+            -196.1,
+            -388.7,
+            -389.2,
+            -392.2,
+            -390.8,
+            187.2,
+            132.0,
+            -300.4
+          ],
+          "true_total_loss": 85.64,
+          "gdp_q4_pct": -6.9,
+          "gdp_q12_pct": -2.46,
+          "unemp_q4_pp": 3.07,
+          "excess_debt_q12_pp": 0.0
+        },
+        "unconf_temp_rate_diff_vs_confined_bps": 140.7,
+        "unconf_temp_eval_on_confined_loss": 88.28,
+        "hist_poststep_h1": {
+          "effective_slope": 0.9912,
+          "perceived_no_policy_gdp_q4_pct": -7.63,
+          "true_no_policy_gdp_q4_pct": -7.7,
+          "mean_abs_gdp_level_gap_pct": 0.939,
+          "rate_diff_vs_confined_bps": 0.12,
+          "perceived_opt_loss": 86.74,
+          "true_opt_loss": 87.24,
+          "dr_bps_mean_q1_q8": -267.3
+        }
+      },
+      {
+        "start": 4,
+        "train_tau_drift_factor": 1.365,
+        "confined_opt": {
+          "dr_bps_mean_q1_q8": -392.9,
+          "dr_path_bps": [
+            -390.7,
+            -393.1,
+            -392.0,
+            -392.3,
+            -393.6,
+            -393.7,
+            -394.5,
+            -392.9
+          ],
+          "true_total_loss": 175.3,
+          "gdp_q4_pct": -3.59,
+          "gdp_q12_pct": -25.66,
+          "unemp_q4_pp": 1.42,
+          "excess_debt_q12_pp": 12.35
+        },
+        "unconf_temp_opt_own": {
+          "dr_bps_mean_q1_q8": -392.9,
+          "dr_path_bps": [
+            -391.0,
+            -393.0,
+            -392.1,
+            -392.1,
+            -393.6,
+            -393.7,
+            -394.5,
+            -393.0
+          ],
+          "true_total_loss": 177.96,
+          "gdp_q4_pct": -3.6,
+          "gdp_q12_pct": -25.96,
+          "unemp_q4_pp": 1.42,
+          "excess_debt_q12_pp": 12.65
+        },
+        "unconf_temp_rate_diff_vs_confined_bps": 0.12,
+        "unconf_temp_eval_on_confined_loss": 175.29,
+        "hist_poststep_h1": {
+          "effective_slope": 1.1763,
+          "perceived_no_policy_gdp_q4_pct": -4.36,
+          "true_no_policy_gdp_q4_pct": -3.72,
+          "mean_abs_gdp_level_gap_pct": 1.626,
+          "rate_diff_vs_confined_bps": 0.16,
+          "perceived_opt_loss": 220.7,
+          "true_opt_loss": 175.29,
+          "dr_bps_mean_q1_q8": -392.9
+        }
+      }
+    ]
+  }
+}

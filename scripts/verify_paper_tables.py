@@ -26,6 +26,7 @@ def main() -> None:
     ca = load("confinement_ablation.json")
     nt = load("neural_tier3.json")
     ps = load("france_policy_suite.json")
+    cp = load("confinement_policy_ablation.json")
     st = load("stress_2019Q4.json")
     fh = load("fair_hardware_speed_bench.json")
 
@@ -49,7 +50,7 @@ def main() -> None:
               f"sign={c['sign_agree']}/{c['n_active']}, med_rel={c['median_rel_err_active']:.2e}, "
               f"flips={c['sign_flips_count']}, vg={c['vg_s']:.2f}s, fd={c['fd_s']:.2f}s")
 
-    print("\n=== Section 5.2 & Table 2: Rolling Forecasts & Baselines ===")
+    print("\n=== Section 5.2 & Table 3: Rolling Forecasts & Baselines ===")
     for key, fkey, label in [
         ("all_2008_2019", "full_2008_2019", "Full 2008Q1-2019Q4 (48)"),
         ("early_2008_2014", "early_2008_2014", "Early 2008Q1-2014Q4 (28)"),
@@ -64,7 +65,7 @@ def main() -> None:
         print(f"  Cons: Untr={b['cons_q14_rmse_ratio_untrained_vs_ar1']:.3f} DABS={b['cons_q14_rmse_ratio_trained_vs_ar1']:.3f} "
               f"VAR1={f['var1_cons_ratio']:.3f} GRU={f['rnn_cons_ratio']:.3f} DSGE={f['dsge_cons_ratio']:.3f}")
 
-    print("\n=== Section 5.2 & Table 3: Same-Server Hardware-Fair Speed Comparison ===")
+    print("\n=== Section 5.2 & Table 4: Same-Server Hardware-Fair Speed Comparison ===")
     assert fh["dabs_problem"]["step_parity_cpu_vs_gpu_5_of_5"] is True
     dg_h = fh["dabs_h200_gpu"]
     dc_96 = fh["dabs_xeon_cpu"]["cores_96_700w"]
@@ -86,7 +87,7 @@ def main() -> None:
     print(f"GPU vs 96-core CPU hardware factor: {sp_f['gpu_vs_96c_cpu_hardware_factor_all33_wave']:.2f}x (33 starts) / "
           f"{sp_f['gpu_vs_96c_cpu_hardware_factor_per_start']:.2f}x (per start)")
 
-    print("\n=== Section 5.2 & Table 4: Confinement Ablation & Neural Tier-3 ===")
+    print("\n=== Section 5.2 & Table 5: Confinement Ablation & Neural Tier-3 ===")
     print(f"Confined  : train={ca['mean_confined_train']:.2f}, oos={ca['mean_confined_oos']:.2f}, drift=1.000x, gap=0.000 pp")
     print(f"Unconf T  : train={ca['mean_unconf_temp_train']:.2f}, oos={ca['mean_unconf_temp_oos']:.2f}, "
           f"drift={ca['mean_max_temp_drift']:.3f}x, gap=0.000 pp")
@@ -96,11 +97,38 @@ def main() -> None:
           f"Tier-2 all_pass={nt['tier2_all_pass']}, OOS {nt['oos_loss_hand']:.2f} -> {nt['oos_loss_nn']:.2f}")
     print(f"Spectrum: >10%={sp['above_10pct_sigma_max']}/{sp['D']}, twin closer={sp['twin_closer_count']}/{sp['twin_n_runs']}")
 
-    print("\n=== Section 5.3: Policy, Conformal Bands & Stress Test ===")
+    print("\n=== Section 5.3 & Table 6: Policy, Confinement Breach, Conformal Bands & Stress Test ===")
     pol = ps["optimal_policy"]
     conf = ps["conformal_bands"]
     ex = st["exact_emp"]
     print(f"Optimal policy: {pol['opt_wall_s']:.2f} s, loss {pol['no_policy']['total_loss']:.2f} -> {pol['optimal']['total_loss']:.2f}")
+    assert cp["bit_identity_check"]["matches_france_policy_suite"] is True
+    p1_h1 = cp["part1_historical_poststep_on_paper1_s00"]["h1_policy_test"]
+    p1_pl = cp["part1_historical_poststep_on_paper1_s00"]["pooled_policy_test"]
+    p2_t = cp["part2_policy_time_confinement_breaches_on_paper1_s00"]["unlocked_temperature"]
+    p2_c = cp["part2_policy_time_confinement_breaches_on_paper1_s00"]["unconfined_poststep_capped_1p344pp"]
+    p2_u = cp["part2_policy_time_confinement_breaches_on_paper1_s00"]["unconfined_poststep_unbounded"]
+    p3 = cp["part3_table4_5start_propagation_to_policy"]
+    print(f"Policy confinement (Hist h=1): rate={p1_h1['true_ledger_eval']['dr_bps_mean_q1_q8']:.1f} bps, "
+          f"perc={p1_h1['perceived_opt_loss']:.2f}, true={p1_h1['true_ledger_eval']['true_total_loss']:.2f}, "
+          f"gap={p1_h1['mean_abs_gdp_level_gap_pct']:.2f}%")
+    print(f"Policy confinement (Hist pool): rate={p1_pl['true_ledger_eval']['dr_bps_mean_q1_q8']:.1f} bps, "
+          f"perc={p1_pl['perceived_opt_loss']:.2f}, true={p1_pl['true_ledger_eval']['true_total_loss']:.2f}, "
+          f"gap={p1_pl['mean_abs_gdp_level_gap_pct']:.2f}% (max {p1_pl['max_abs_gdp_level_gap_pct']:.2f}%)")
+    print(f"Policy confinement (Pol temp): drift={p2_t['tau_drift_factor']:.1f}x, "
+          f"rate={p2_t['true_fixed_temp_eval']['dr_bps_mean_q1_q8']:.1f} bps, "
+          f"perc={p2_t['perceived_policy_loss']:.2f}, true={p2_t['true_fixed_temp_eval']['true_total_loss']:.2f}")
+    print(f"Policy confinement (Pol cap 1.344): rate={p2_c['true_ledger_eval']['dr_bps_mean_q1_q8']:.1f} bps "
+          f"(-{p2_c['mean_abs_rate_diff_vs_confined_bps']:.1f} bps), perc={p2_c['perceived_policy_loss']:.2f}, "
+          f"true={p2_c['true_ledger_eval']['true_total_loss']:.2f} (-{p2_c['loss_understatement_pct']:.1f}%), "
+          f"debt={p2_c['true_ledger_eval']['excess_debt_q12_pp']:.2f} pp, gap={p2_c['mean_abs_gdp_gap_injected_pct']:.2f}%")
+    print(f"Policy confinement (Pol unbounded): rate={p2_u['true_ledger_eval']['dr_bps_mean_q1_q8']:.1f} bps "
+          f"(-{p2_u['mean_abs_rate_diff_vs_confined_bps']:.1f} bps), perc={p2_u['perceived_policy_loss']:.2f}, "
+          f"true={p2_u['true_ledger_eval']['true_total_loss']:.2f} (-{p2_u['loss_understatement_pct']:.1f}%), "
+          f"debt={p2_u['true_ledger_eval']['excess_debt_q12_pp']:.2f} pp, gap={p2_u['mean_abs_gdp_gap_injected_pct']:.2f}%")
+    print(f"Policy confinement (5-start prop): mean_tau={p3['mean_train_tau_drift']:.3f}x, "
+          f"mean_rate_diff={p3['mean_unconf_temp_rate_diff_bps']:.2f} bps, "
+          f"s3_rate_diff={p3['starts'][3]['unconf_temp_rate_diff_vs_confined_bps']:.1f} bps")
     print(f"Conformal 90%: GDP {conf['gdp']['raw_cov_pct']:.1f}% -> {conf['gdp']['split_cov_pct']:.1f}%, "
           f"Cons {conf['cons']['raw_cov_pct']:.1f}% -> {conf['cons']['split_cov_pct']:.1f}%")
     print(f"18-industry stress: uniform={ex['uniform_size']:.3f}, opt={ex['opt_size']:.3f} "
