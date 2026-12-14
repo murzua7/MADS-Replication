@@ -9,7 +9,7 @@ Replication scripts, aggregate experimental outputs, and public-data baselines f
 **No proprietary or licensed microdata are included in this repository.**
 
 - `data/france_national_accounts_2003_2019.csv` contains strictly public quarterly aggregate French national accounts (real gross domestic product (GDP), household consumption, gross fixed capital formation, consumer price index, and unemployment rate from 2003Q1 through 2019Q4, sourced from Eurostat and the French National Institute of Statistics and Economic Studies (INSEE)).
-- `results/*.json` contains strictly aggregate summary statistics, timings, and evaluation metrics produced by the experiments in Section 5 of the paper.
+- `results/*.json` contains strictly aggregate summary statistics, timings, and evaluation metrics produced by the Differentiable Agent-Based Simulator (DABS) experiments in Section 5 of the paper.
 - Opening balance-sheet microdata used to initialise the 38,219-agent French economy (such as Household Finance and Consumption Survey, Compustat, or bank-panel microdata) are excluded by license and must be obtained directly from their official providers.
 
 ## Repository Structure
