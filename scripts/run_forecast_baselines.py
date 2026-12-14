@@ -1,4 +1,4 @@
-"""Reproduce Table 2 Panel B rolling baselines (AR(1), VAR(1), Ridge-VAR(2), GRU-RNN, NK-DSGE)
+"""Reproduce Table 3 Panel B rolling baselines (AR(1), VAR(1), Ridge-VAR(2), GRU-RNN, NK-DSGE)
 directly from public French quarterly national accounts (2003Q1-2019Q4).
 """
 import argparse
@@ -42,7 +42,7 @@ d_unemp = np.diff(unemp) / 100.0  # in decimal points
 Y_all = np.column_stack([g_gdp, g_cons, g_gfcf, g_cpi, d_unemp])
 q_to_i = {q: i for i, q in enumerate(g_qs)}
 
-# Origins: 48 historical origins 2008Q1..2019Q4 (matching Table 2 exactly)
+# Origins: 48 historical origins 2008Q1..2019Q4 (matching Table 3 exactly)
 origins = [q for q in g_qs if "2008Q1" <= q <= "2019Q4"]
 assert len(origins) == 48
 
@@ -343,7 +343,7 @@ records = []
 for oq in origins:
     oi = q_to_i[oq]
     yr = int(oq[:4])
-    # Valid horizons <= 2019Q4 (matching Table 2)
+    # Valid horizons <= 2019Q4 (matching Table 3)
     valid_h = [h for h in range(4) if (oi + h) < len(g_qs)]
     obs_g = np.array([g_gdp[oi + h] for h in valid_h])
     obs_c = np.array([g_cons[oi + h] for h in valid_h])

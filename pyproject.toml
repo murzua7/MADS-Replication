@@ -1,7 +1,7 @@
 [project]
 name = "mads-replication"
 version = "0.1.0"
-description = "Public replication package for Multi-Agent Differentiable Simulators (Urzua, 2026)"
+description = "Public replication package for Multi-Agent Differentiable Simulators (Urzua, Calinescu, and Wooldridge, 2026)"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }

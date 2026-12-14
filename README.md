@@ -2,7 +2,7 @@
 
 Replication scripts, aggregate experimental outputs, and public-data baselines for:
 
-> **Matias Urzúa (2026).** *Multi-Agent Differentiable Simulators.*
+> **Matias Urzúa, Anisoara Calinescu, and Michael Wooldridge (2026).** *Multi-Agent Differentiable Simulators.*
 
 ## Data Custody Notice
 
